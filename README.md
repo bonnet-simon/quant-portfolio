@@ -1,4 +1,3 @@
-[main_README_for_GitHub.md](https://github.com/user-attachments/files/36901874/main_README_for_GitHub.md)
 # Quant Portfolio
 
 A series of small, transparent quantitative-finance projects, built one module at a time to learn by doing. Each module is self-contained, documented and reproducible.
